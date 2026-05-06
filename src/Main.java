@@ -26,7 +26,6 @@ public class Main {
         System.out.println();
 
 
-
         for (int i = one.length - 1; i >= 0; i--) {
             if (i != one.length - 1) {
                 System.out.print(", ");
@@ -37,8 +36,7 @@ public class Main {
         System.out.println();
 
 
-
-        for (int p = two.length - 1; p>= 0; p--) {
+        for (int p = two.length - 1; p >= 0; p--) {
             if (p != two.length - 1) {
                 System.out.print(", ");
             }
@@ -48,8 +46,7 @@ public class Main {
         System.out.println();
 
 
-
-        for (int k = three.length - 1; k>= 0; k--) {
+        for (int k = three.length - 1; k >= 0; k--) {
             if (k != three.length - 1) {
                 System.out.print(", ");
             }
@@ -61,19 +58,19 @@ public class Main {
         System.out.println();
 
 
-        for ( int j = 0; j < one.length; j++){
-            if ( one[j] % 2 != 0) {
+        for (int j = 0; j < one.length; j++) {
+            if (one[j] % 2 != 0) {
                 one[j]++;
 
 
             }
         }
-for (int j = 0; j < one.length; j++){
-    if (j !=0){
-        System.out.print(", ");
-    }
-    System.out.print(one[j]);
-}
+        for (int j = 0; j < one.length; j++) {
+            if (j != 0) {
+                System.out.print(", ");
+            }
+            System.out.print(one[j]);
+        }
         System.out.println();
     }
 
